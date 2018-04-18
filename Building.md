@@ -1,1 +1,1 @@
-TODO: building from source instructions
+![tracy](https://www.dropbox.com/s/8x96r3nvicr3jc2/Tracy_Logo_RGB-01.svg?dl=0)TODO: building from source instructions
