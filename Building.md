@@ -19,7 +19,7 @@ and the `$GOPATH` environment variable is properly <a href="https://golang.org/d
 Also, make sure `$GOPATH/bin` is in your path so we can run some commands from the 
 command line.
 
-Mac Users: Due to a <a href="https://github.com/golang/go/issues/19734">bug</a> with CGo, make sure 
+*Mac Users:* Due to a <a href="https://github.com/golang/go/issues/19734">bug</a> with CGo, make sure 
 you have at least version 1.8.1 of Golang installed.
 
 ### NPM
