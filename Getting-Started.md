@@ -29,6 +29,8 @@ look like `zzXSSzz` or `zzPLAINzz`. For a listing of the various tracers and the
 see the configuration section. `tracy` stores these payloads and looks for them in the DOM
 while the tester browses the application.
 
+![extension-use](https://user-images.githubusercontent.com/16947503/39001504-469baf0e-43ab-11e8-8643-e1e1751ee6f1.png)
+
 Tracer strings should be chosen wisely, as the server of the web application might 
 not accept all types of tracer string payloads as input. For example, email form
 fields often have strict input validation and will probably not accept an 
