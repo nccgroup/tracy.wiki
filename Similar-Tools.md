@@ -1,5 +1,3 @@
-# Useful Links
-
 ## Related Tools
 
 * [DOMinator](http://blog.mindedsecurity.com/2015/02/comparing-dom-based-xss-identification.html)
