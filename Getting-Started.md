@@ -6,6 +6,9 @@ Install the browser extension with Firefox or Chrome using one of the following 
 
 Or use the icon at the bottom, right of the UI.
 
+## Running the binary
+
+
 ## Usage
 The entire workflow for the extension involves inserting "tracer strings" into the
 web page being tested. A tracer string is a special string that the `tracy` knows 
