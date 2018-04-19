@@ -9,6 +9,10 @@ Or use the icon at the bottom, right of the UI.
 ## Running the binary
 
 ~~~
+ ./tracy 
+[*] Proxy server:	127.0.0.1:7777
+[*] Config server:	127.0.0.1:6666
+[*] Tracer server:	127.0.0.1:8081
 ~~~
 
 ## Usage
