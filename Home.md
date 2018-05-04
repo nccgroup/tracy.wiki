@@ -5,6 +5,3 @@
 Welcome to `tracy`! Let's eliminate XSS from the web. 
 
 This wiki contains documentation for how to build, use and configure `tracy` effectively on web application penetration tests. When things undoubtedly become confusing or need clarification, or you would like to submit feature requests or recommendations, please file an issue or contact us. We'd be happy to do our best to help.
-
-jake.heath@nccgroup.trust<br>
-michael.robert@nccgroup.trust
