@@ -1,7 +1,7 @@
 ## Burp Setup
 The tracer proxy does not require Burp, but it is intended to be used during the
 initial documentation phase of a web application penetration test. It is likely
-that Burp will be used throughout the engagement, so proxying Burp through the tracer
+that Burp will be used throughout the engagement, so proxying Burp through the tracy
 proxy allows us to retain all the information collected during documentation. It
 also allows for using Burp to inject tracer strings into tailored inputs, such as
 headers or Intruder payloads.
