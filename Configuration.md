@@ -39,7 +39,7 @@ Here is the default contents of the config file:
   "tracer-server": "127.0.0.1:8081",
   "proxy-server": "127.0.0.1:7777",
   "auto-launch": "default",
-  "public-key-loc": "%s",
-  "private-key-loc": "%s",
+  "public-key-loc": "",
+  "private-key-loc": "",
 }
 ~~~
