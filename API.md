@@ -17,8 +17,5 @@ state of the application:
 * POST    - /tracers/events/bulk:       Add a large number of tracer events to multiple tracers
 * GET     - /tracers/{tracerID}/events: Get all corresponding events for a tracer
 * POST    - /tracers/{tracerID}/events: Add an event
-* POST    - /labels:                    Add a label
-* GET     - /labels/{tracerID}:         Get a label
-* GET     - /labels:                    Get all labels
 * GET     - /:                          Base of web application
 ~~~
