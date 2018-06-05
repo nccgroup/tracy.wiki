@@ -14,7 +14,7 @@ try the `GEN-XSS` field to generate a payload.
 After the application is mapped, open the `tracy` UI and view the data that was collected. Identify any known vulnerable
 cases of XSS that `tracy` calls out and verify and suspicious cases.
 
-## Burp Setup
+## Burp Workflow
 The `tracy` proxy does not require Burp, but it is intended to be used during the
 initial documentation phase of a web application penetration test. It is likely
 that Burp will be used throughout the engagement, so proxying Burp through the `tracy`
