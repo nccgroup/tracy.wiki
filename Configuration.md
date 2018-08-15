@@ -5,10 +5,8 @@ The **~/.tracy** folder in your home directory contains files used to store info
 The following is a list of the available parameters in the config file:
 
 * **tracers** - This is a list of the type of tracers that will be used in the plugin. 
-* **default-tracer** - This is the default tracer that will be used in autofill.
 * **tracer-server** - The port that the API server will be listening on.
 * **proxy-server** - The port that the proxy server will be listing on.
-* **auto-fill** - Currently does nothing but should autofill in the default tag into all input fields in future
 * **server-whitelist** - This whitelist is used to block the proxy from looking at these host. this is used right now to prevent recursion.
 * **auto-launch** - This tells `tracy` if you want to auto launch the browser when you start the program. There is three options default(this will launch in the default browser), off(This will make this a no-op), and if you put anything else here it will run it as a command on launch.. be careful with this option and don't do something silly. 
 * **public-key-loc** - The location of the public key used by the proxy
