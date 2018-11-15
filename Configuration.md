@@ -5,10 +5,9 @@ The **~/.tracy** folder in your home directory contains files used to store info
 The following is a list of the available parameters in the config file:
 
 * **tracers** - This is a list of the type of tracers that will be used in the plugin. 
-* **tracer-server** - The port that the API server will be listening on.
-* **proxy-server** - The port that the proxy server will be listing on.
-* **server-whitelist** - This whitelist is used to block the proxy from looking at these host. this is used right now to prevent recursion.
-* **auto-launch** - This tells `tracy` if you want to auto launch the browser when you start the program. There is three options default(this will launch in the default browser), off(This will make this a no-op), and if you put anything else here it will run it as a command on launch.. be careful with this option and don't do something silly. 
+* **tracer-server** - The host:port tracy will be listening on.
+* **server-whitelist** - This whitelist is used to block the proxy from looking at these host:port combination. This is used right now to prevent recursion, but could be used to prevent particular sites from not using the proxy.
+* **auto-launch** - This tells `tracy` if you want to auto launch the browser when you start the program. It is a boolean value of 'true' or 'false'. 
 * **public-key-loc** - The location of the public key used by the proxy
 * **private-key-loc** - The location of the private key used by the proxy
 
@@ -16,27 +15,19 @@ The following is a list of the available parameters in the config file:
 
 Here is the default contents of the config file:
 
-~~~json
-{
+~~~json{
   "tracers": {
     "zzPLAINzz": "[[ID]]",
     "zzXSSzz": "\\\"'<[[ID]]>",
     "GEN-XSS": "\\\"'<[[ID]]>",
-    "GEN-PLAIN": "[[ID]]",
-   },
-  "default-tracer": "zzPLAINzz",
-  "server-whitelist": [
-    "localhost:8081",
-    "127.0.0.1:8081",
-    "localhost:3000",
-    "127.0.0.1:3000",
-    "127.0.0.1:6001",
-    "localhost:6001"
-  ],
-  "tracer-server": "127.0.0.1:8081",
-  "proxy-server": "127.0.0.1:7777",
-  "auto-launch": "default",
+    "GEN-PLAIN": "[[ID]]"
+  },
+  "server-whitelist": ["tracy:80", "127.0.0.1:3000"],
+  "tracer-server": "127.0.0.1:7777",
+  "external-hostname": "",
+  "auto-launch": "false",
   "public-key-loc": "",
   "private-key-loc": "",
+  "version": "0.5"
 }
 ~~~
