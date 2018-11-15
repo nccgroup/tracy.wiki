@@ -22,6 +22,5 @@ proxy allows the tester to retain all the information collected during the mappi
 also allows for using Burp to inject tracer strings into tailored inputs, such as
 headers, Intruder payloads, Repeater tabs, and hidden form fields which would otherwise be difficult from 
 the web application UI. To proxy Burp through the `tracy` proxy, do not configure the browser to use the `tracy` proxy in this case.  Instead, as normal when using Burp, configure the web browser to proxy its HTTP traffic through the desired Burp listening port, then in Burp use the upstream proxy to forward all traffic to the `tracy` proxy.  To do this, in Burp at `User options -> Upstream Proxy Servers` add a rule with `Destination 
-host` set to `*` pointing to the `tracy` proxy.  [See the docs](https://support.portswigger.net/customer
-/portal/articles/2363078-burp-suite-options-upstream-proxy-servers) for more on Burp upstream proxy 
+host` set to `*` pointing to the `tracy` proxy.  [See the docs](https://support.portswigger.net/customer/portal/articles/2363078-burp-suite-options-upstream-proxy-servers) for more on Burp upstream proxy 
 servers.
