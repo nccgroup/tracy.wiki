@@ -57,5 +57,4 @@ The UI shows all tracer strings that have been added to the web application and
 the locations where they have triggered events. Additionally, there is a tracer API
 exposed at http://127.0.0.1:7777 that can be used to build more complex UIs or programs
 to analyze the sinks and sources of an application after all the data has been collected.
-The API documentation can be found in the `README.md` file located in the "tracer"
-package.
+The API documentation can be found 
