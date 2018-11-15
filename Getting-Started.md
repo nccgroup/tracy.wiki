@@ -4,14 +4,17 @@ Install the browser extension with Firefox or Chrome using one of the following 
 [firefox](https://addons.mozilla.org/en-US/firefox/addon/tracyplugin/)<br>
 [chrome](https://chrome.google.com/webstore/detail/tracy/lcgbimfijafcjjijgjoodgpblgmkckhn)
 
-Or use the icon at the bottom, right of the UI.
+Or use the icon at the bottom, right of the UI. If you running tracy from a release that is not
+the latest release or from a particular commit, you will have to load the extension using the 
+add-on [developer options](https://developer.chrome.com/extensions/getstarted). When loading 
+an unpacked extension, load the `plugin/manifest.json` file from the commit version you are trying 
+to run tracy from.
 
 ## Running the binary
 
 ~~~
 $ ./tracy 
 [*] Proxy server:	127.0.0.1:7777
-[*] Tracer server:	127.0.0.1:8081
 ~~~
 
 ## Usage
