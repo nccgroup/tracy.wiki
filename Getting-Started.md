@@ -51,11 +51,11 @@ form. The `tracy` proxy will find any tracer strings
 in the request and replace them with their corresponding tracer string payload. 
 Any time these random values are spotted in a potential sink location, an event is 
 triggered by the proxy or the extension. These events can be viewed in the UI, default
-located at http://127.0.0.1:8081. 
+located at http://127.0.0.1:7777. 
 
 The UI shows all tracer strings that have been added to the web application and
 the locations where they have triggered events. Additionally, there is a tracer API
-exposed at http://127.0.0.1:8081 that can be used to build more complex UIs or programs
+exposed at http://127.0.0.1:7777 that can be used to build more complex UIs or programs
 to analyze the sinks and sources of an application after all the data has been collected.
 The API documentation can be found in the `README.md` file located in the "tracer"
 package.
