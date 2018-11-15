@@ -14,7 +14,7 @@ to run tracy from.
 
 ~~~
 $ ./tracy 
-[*] Proxy server:	127.0.0.1:7777
+Tracer server:	127.0.0.1:7777
 ~~~
 
 ## Usage
