@@ -20,6 +20,13 @@ $ ./tracy
 Tracer server:	127.0.0.1:7777
 ~~~
 
+## Setting up the extension
+
+The host and port should match the host and port that is listed in the command line when you run the binary:
+
+* In Firefox, navigate to `about:addons` in the URL bar to configure the preferences to the desired host and port.
+* In Chrome, navigate to `chrome://extensions` in the URL bar, click the `Details` button, and then `Extension options` to configure the host and port.
+
 ## Usage
 The entire workflow for the extension involves inserting "tracer strings" into the
 web page being tested. A tracer string is a special string that the `tracy` knows 
