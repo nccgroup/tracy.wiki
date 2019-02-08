@@ -44,7 +44,7 @@ go get github.com/nccgroup/tracy
 ```
 ### Build it
 ```
-$ cd $GOPATH/src/tracy
+$ cd $GOPATH/src/github.com/nccgroup/tracy
 
 # Test
 $ make test
