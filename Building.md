@@ -40,10 +40,7 @@ $ brew install node
 ## Building
 ### Download source
 ```bash
-# Make these directories wherever your Golang sources live on your system.
-$ mkdir -p $GOPATH/{src,bin}
-# Download the source files into that directory.
-$ git clone git@github.com:nccgroup/tracy.git $GOPATH/src/
+go get github.com/nccgroup/tracy
 ```
 ### Build it
 ```
