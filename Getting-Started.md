@@ -4,28 +4,11 @@ Install the browser extension with Firefox or Chrome using one of the following 
 [firefox](https://addons.mozilla.org/en-US/firefox/addon/tracyplugin/)<br>
 [chrome](https://chrome.google.com/webstore/detail/tracy/lcgbimfijafcjjijgjoodgpblgmkckhn)
 
-Or use the icon at the bottom, right of the UI. 
-
 ### If you running tracy from a release that is not the latest release or from a particular commit
 
-load the extension using the add-on [developer options](https://developer.chrome.com/extensions/getstarted). When
+Load the extension using the add-on [developer options](https://developer.chrome.com/extensions/getstarted). In order to get the UI working, you will need to build it with `npm run build` from the root directory of the project. Once that is done, you should be able to sideload the extension using the browser development options. When
 loading an unpacked extension, load the `plugin/manifest.json` file from the commit version you are trying 
-to run tracy from. Currently, the extension and binary go hand-in-hand and aren't really worrying about
-backwards compatibility until its more stable.
-
-## Running the binary
-
-~~~
-$ ./tracy 
-Tracer server:	127.0.0.1:7777
-~~~
-
-## Setting up the extension
-
-The host and port should match the host and port that is listed in the command line when you run the binary:
-
-* In Firefox, navigate to `about:addons` in the URL bar to configure the preferences to the desired host and port.
-* In Chrome, navigate to `chrome://extensions` in the URL bar, click the `Details` button, and then `Extension options` to configure the host and port.
+to run tracy from.
 
 ## Usage
 The entire workflow for the extension involves inserting "tracer strings" into the
@@ -57,11 +40,6 @@ After a tracer string has been added to an input field, the tester will submit t
 form. The `tracy` proxy will find any tracer strings
 in the request and replace them with their corresponding tracer string payload. 
 Any time these random values are spotted in a potential sink location, an event is 
-triggered by the proxy or the extension. These events can be viewed in the UI, default
-located at http://127.0.0.1:7777. 
-
-The UI shows all tracer strings that have been added to the web application and
-the locations where they have triggered events. Additionally, there is a tracer API
-exposed at http://127.0.0.1:7777 that can be used to build more complex UIs or programs
-to analyze the sinks and sources of an application after all the data has been collected.
-The API documentation can be found [here](https://github.com/nccgroup/tracy/wiki/API)
+triggered by the proxy or the extension. These events can be viewed in the UI. Click
+the extension icon to see the UI. The UI shows all tracer strings that have been added 
+to the web application and the locations where they have triggered events. 
