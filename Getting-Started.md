@@ -15,7 +15,7 @@ The entire workflow for the extension involves inserting "tracer strings" into t
 web page being tested. A tracer string is a special string that the `tracy` knows 
 about and can look for in HTTP requests, DOM mutations, and other potentially interesting
 JavaScript interactions. These tracer strings are created using the `tracy` logo (the owl) next to inputs
-that are either replaced by the `tracy` proxy or generated on-the-fly.
+that are either replaced by the extension when the form field is submitted or generated on-the-fly.
 
 While navigating a web application, the extension will highlight potential fields 
 of interest with a colored box and the `tracy` logo. The tester can click the logo and pick
