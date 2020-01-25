@@ -55,8 +55,7 @@ to be traced. The extension marks this input with a reference and documents any
 time this reference is seen in a server response, written to the DOM, or used in
 one of the other dangerous method mentioned above. 
 
-The extension makes use of a light-weight proxy to monitor server responses and
-MutationObserver<sup>[7](#mutation-obs)</sup> to monitor DOM writes. Additionally,
+The extension makes use of the MutationObserver<sup>[7](#mutation-obs)</sup> to monitor DOM writes. Additionally,
 the extension proxies<sup>[8](#proxy-func)</sup> a few functions that are considered
 dangerous and checks to see if these functions are executing arguments that contain
 one of the collected references.
